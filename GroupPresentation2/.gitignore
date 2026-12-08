@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+.ipynb_checkpoints/
+.env
+.vscode/
+Thumbs.db
+setup_log.txt
