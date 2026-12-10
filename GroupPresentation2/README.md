@@ -2,7 +2,6 @@
 
 | Team member | Student ID |
 |:--|--:|
-| Asangika Hettiarachchi | 7461502 |
 | Juan Antonio Sainz Galvez | 9072844 |
 | Ved Vishal Patel | 9111628 |
 
@@ -19,6 +18,7 @@ GroupPresentation2/
 ├── src/model_evaluation.py                   # shared helper: confusion matrix + metrics for both models
 ├── data/                                     # three source files (same as Workshop C)
 ├── requirements.txt
+├── GroupPresentation2_Classification.md      # seven-minute run sheet (speaker notes)
 └── setup_env.bat                             # creates .venv in this folder and installs requirements.txt
 ```
 
@@ -37,7 +37,6 @@ GroupPresentation2/
 ## Work split
 | Order | Member | Sections |
 |:-:|:--|:--|
-| 1 | Antonio | A–C: title, setup, data cleaning, shared evaluation helper, GitHub folder |
-| 2 | Asangika | D–F: binary target, train/test split and similarity check, Logistic Regression |
-| 3 | Ved | G–H: Naïve Bayes, comparison table |
-| 4 | Antonio | I–J: best classifier, conclusions; final run and D2L submission |
+| 1 | Antonio | A–F: title, setup, data cleaning, shared evaluation helper, binary target, train/test split, Logistic Regression |
+| 2 | Ved | G–H: Naïve Bayes, comparison table, seven-minute run sheet |
+| 3 | Antonio | I–J: best classifier, conclusions; final run and D2L submission |
